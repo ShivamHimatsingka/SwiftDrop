@@ -6,6 +6,26 @@
 platform and compatible with the open [LocalSend v2 protocol](https://github.com/localsend/protocol),
 so it also works with every device that already runs LocalSend (Linux included).
 
+<table>
+  <tr>
+    <th>Mac menu bar</th><th>iPhone</th><th>Android</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/mac-panel.png" width="260" alt="SwiftDrop menu-bar panel on a Mac, listing nearby devices and recent transfers"></td>
+    <td><img src="docs/screenshots/iphone-home.png" width="230" alt="SwiftDrop on iPhone: receiving settings and nearby devices"></td>
+    <td><img src="docs/screenshots/android-home.png" width="230" alt="SwiftDrop on Android: receiving settings and nearby devices"></td>
+  </tr>
+  <tr>
+    <th>Incoming on iPhone</th><th colspan="2">Incoming on Android</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/iphone-incoming.png" width="230" alt="iPhone prompt: Alex's iPhone would like to share Project brief.pdf, with Decline and Accept"></td>
+    <td colspan="2"><img src="docs/screenshots/android-incoming.png" width="230" alt="Android prompt: Alex's iPhone would like to share Project brief.pdf, with Decline and Accept"></td>
+  </tr>
+</table>
+
+<sub>Screenshots use demo devices. To reproduce the Mac one: <code>open -a SwiftDrop --args -SwiftDropShowPanel YES</code> opens the panel at launch.</sub>
+
 | | Mac | iPhone / iPad | Android | Windows |
 |---|---|---|---|---|
 | Tech | Swift + SwiftUI | Swift + SwiftUI | Kotlin + Compose | .NET 8 + WPF |

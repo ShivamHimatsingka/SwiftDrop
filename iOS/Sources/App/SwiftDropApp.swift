@@ -66,7 +66,7 @@ struct HomeView: View {
                         .tint(.primary)
                     }
                 } header: { Text("Allow me to be discovered by") } footer: {
-                    Text("Keep SwiftDrop open to receive. iOS doesn’t let apps other than AirDrop listen in the background.")
+                    Text("SwiftDrop keeps receiving in the background and while your iPhone is locked. Don’t swipe it away in the app switcher — iOS won’t restart it until you open it again.")
                 }
 
                 Section {

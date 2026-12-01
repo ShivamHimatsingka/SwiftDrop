@@ -14,6 +14,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             let model = AppModel.shared
             model.start()
             statusController = StatusItemController(model: model)
+            // `open -a SwiftDrop --args -SwiftDropShowPanel YES` opens the panel at launch (for screenshots).
+            if UserDefaults.standard.bool(forKey: "SwiftDropShowPanel") {
+                let c = statusController; DispatchQueue.main.asyncAfter(deadline: .now() + 4) { c?.showPopover() }
+            }
         }
         control.start()
     }

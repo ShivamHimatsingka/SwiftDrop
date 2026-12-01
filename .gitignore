@@ -17,3 +17,4 @@ Windows/**/obj/
 Windows/dist/
 # Release staging
 dist/
+iOS/build-sim/
